@@ -135,4 +135,4 @@ Studio Lite is **MIT licensed**. However, the following files and directories in
 ## How you can help
 Contributions are welcome! You don't need to write any code, I'll be very happy if you told me what you didn't like, or what you'd like added.
 
-[^1]: _Roblox_ is a registered trademark of Roblox Corporation.
+[^1]: _Roblox_ is a registered trademark of Roblox Corporation.(I made it so you can uses the website now from lilalien45)
